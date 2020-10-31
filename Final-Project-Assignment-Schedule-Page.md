@@ -11,5 +11,5 @@
 ## Project Backlog
 | Target Milestone |	Status |	Owner |	Issue Link               |
 -------------------|-----------|--------------|---------------------------|
-| Sprint 1 |	:heavy_plus_sign: |	Dan |	Yocto Environment Setup |
-| Sprint 1 |	:red_circle:	 | Dan |	Package XYZ1 Addition |
+| Sprint 1 |	:x: |	Pavan |	[Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/2#issue-733814856) |
+| Sprint 1 |	:x:	 | Pavan |	Package XYZ1 Addition |
