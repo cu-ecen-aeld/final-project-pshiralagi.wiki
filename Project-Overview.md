@@ -4,40 +4,33 @@ The system represented in the figure below consists of two subsystems. Subsystem
 
 ![System Block Diagram](https://drive.google.com/uc?export=view&id=1BCDpbLHlkt1XPTrQYFI3Bs8rWlC0_iQ0)
 
-Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+### Target Build System
+Buildroot will be the target build system on both subsystems.
 
-Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
+### Hardware Platform
+Raspberry Pi's will be used as hardware platforms to run Linux.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I have requested two Raspberry Pi's along with a USB cable and SD card for each from the department.
 
-Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+### Open Source Projects Used
+At this time I do not intend on using any open source content.
 
-Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+### Previously Discussed Content
+I plan to use the aesdsocket content partially, making necessary modifications to send accelerometer data received over IPC between the two Raspberry Pi's. I will also modify the aesdchar driver to read data from the accelerometer.
 
 New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+I will modify buildroot to run Linux on the Raspberry Pi. Additionally, I will implement a form of IPC to send data between the process implementing driver reads and the process running the socket on subsystem 1.
 
 Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+There is no shared material present in this project.
 
 Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-5013/final-project-pshiralagi]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application code will be hosted in in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
-
-Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-Team project members:
-TBD: list members. List high level role in the project for each member
+I request 1 additional repositories for application code.
 
 Schedule Page
 TBD: Include link to shared schedule wiki page below.
