@@ -9,7 +9,7 @@
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone |	Status |	Owner |	Issue | Link               |
--------------------|-----------|--------------|-------|--------------------|
+| Target Milestone |	Status |	Owner |	Issue Link               |
+-------------------|-----------|--------------|---------------------------|
 | Sprint 1 |	:heavy_plus_sign: |	Dan |	Yocto Environment Setup |
 | Sprint 1 |	:red_circle:	 | Dan |	Package XYZ1 Addition |
