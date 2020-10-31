@@ -12,4 +12,8 @@
 | Target Milestone |	Status |	Owner |	Issue Link               |
 -------------------|-----------|--------------|---------------------------|
 | Sprint 1 |	:x: |	Pavan |	[Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/2#issue-733814856) |
-| Sprint 1 |	:x:	 | Pavan |	Package XYZ1 Addition |
+| Sprint 1 |	:x:	 | Pavan |	[Accelerometer Functionality Test]|
+| Sprint 1 |	:x:	 | Pavan |	[Accelerometer Interfacing]|
+| Sprint 2 |	:x:	 | Pavan |	[Client/Server Socket Implementation]|
+| Sprint 3 |	:x:	 | Pavan |	[Inter-process Communication]|
+| Sprint 3 |	:x:	 | Pavan |	[Cleanup and Testing]|
