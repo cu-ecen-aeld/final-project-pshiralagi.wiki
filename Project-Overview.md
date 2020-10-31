@@ -28,7 +28,7 @@ Source Code Organization
 
 Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-5013/final-project-pshiralagi]
 
-Application code will be hosted in in a repository at [TBD]
+Application code will be hosted in in a repository at [https://github.com/cu-ecen-5013/final-project-pshiralagi-1]
 
 I request 1 additional repositories for application code.
 
