@@ -30,7 +30,7 @@ Buildroot Repository will be hosted at [https://github.com/cu-ecen-5013/final-pr
 
 Application code will be hosted in in a repository at [https://github.com/cu-ecen-5013/final-project-pshiralagi-1]
 
-I acquired 1 additional repositories for application code.
+I acquired 1 additional repository for application code.
 
 ### Schedule Page
 [Link to schedule page](https://github.com/cu-ecen-5013/final-project-pshiralagi/wiki/Final-Project-Assignment-Schedule-Page)
