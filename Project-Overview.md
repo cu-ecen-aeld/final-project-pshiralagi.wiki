@@ -18,19 +18,19 @@ At this time I do not intend on using any open source content.
 ### Previously Discussed Content
 I plan to use the aesdsocket content partially, making necessary modifications to send accelerometer data received over IPC between the two Raspberry Pi's. I will also modify the aesdchar driver to read data from the accelerometer.
 
-New Content
+### New Content
 I will modify buildroot to run Linux on the Raspberry Pi. Additionally, I will implement a form of IPC to send data between the process implementing driver reads and the process running the socket on subsystem 1.
 
-Shared Material
+### Shared Material
 There is no shared material present in this project.
 
-Source Code Organization
+### Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-5013/final-project-pshiralagi]
+Buildroot Repository will be hosted at [https://github.com/cu-ecen-5013/final-project-pshiralagi]
 
 Application code will be hosted in in a repository at [https://github.com/cu-ecen-5013/final-project-pshiralagi-1]
 
-I request 1 additional repositories for application code.
+I acquired 1 additional repositories for application code.
 
-Schedule Page
-TBD: Include link to shared schedule wiki page below.
+### Schedule Page
+[Link to schedule page](https://github.com/cu-ecen-5013/final-project-pshiralagi/wiki/Final-Project-Assignment-Schedule-Page)
