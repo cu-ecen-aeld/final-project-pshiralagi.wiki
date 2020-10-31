@@ -2,7 +2,7 @@
 This course has presented ideas in Embedded Linux which have been reinforced by the assignments we have covered through the semester, giving us a thorough understanding of these topics. In this project my goal is to get some practical experience with some of the ideas presented in the lectures but not covered by our assignments.
 The system represented in the figure below consists of two subsystems. Subsystem 1 acts as the data producer, it runs two separate processes, one to read data from the accelerometer (producer process) and the other to implement socket programming (consumer process). Data read from the accelerometer is passed to the socket process through a form of inter-process communication (IPC). This data is then passed to the second subsystem (consumer subsystem) which displays the data through UART on the terminal of a computer.
 
-![System Block Diagram](https://drive.google.com/drive/u/1/folders/1P8nlWYQO9Tke-Jlx3iogHo_Ekg3DH89h)
+![System Block Diagram](https://drive.google.com/uc?export=view&id=<1BCDpbLHlkt1XPTrQYFI3Bs8rWlC0_iQ0>)
 
 Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
