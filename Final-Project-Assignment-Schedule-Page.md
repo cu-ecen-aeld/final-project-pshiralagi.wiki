@@ -12,8 +12,10 @@
 | Target Milestone |	Status |	Owner |	Issue Link               |
 -------------------|-----------|--------------|---------------------------|
 | Sprint 1 |	:heavy_check_mark: |	Pavan |	[Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/2#issue-733814856) |
+| Sprint 1 |	:heavy_check_mark:	 | Pavan |	[Raspberry Pi Pin Test](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/5#issue-738579500)|
 | Sprint 1 |	:heavy_check_mark:	 | Pavan |	[Accelerometer Functionality Test](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/3#issue-734186004)|
 | Sprint 1 |	:heavy_check_mark:	 | Pavan |	[Accelerometer Interfacing](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/4#issue-734186753)|
-| Sprint 2 |	:x:	 | Pavan |	[Client/Server Socket Implementation]|
+| Sprint 2 |	:x:	 | Pavan |	[Replace accelerometer with PIR or switch](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/6#issue-738581434)|
+| Sprint 2 |	:x:	 | Pavan |	[Client/Server Socket Implementation](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/7#issue-738581780)|
 | Sprint 3 |	:x:	 | Pavan |	[Inter-process Communication]|
 | Sprint 3 |	:x:	 | Pavan |	[Cleanup and Testing]|
