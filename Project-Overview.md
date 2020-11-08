@@ -26,9 +26,9 @@ There is no shared material present in this project.
 
 ### Source Code Organization
 
-Buildroot Repository will be hosted at [https://github.com/cu-ecen-5013/final-project-pshiralagi]
+Buildroot Repository will be hosted at (https://github.com/cu-ecen-5013/final-project-pshiralagi)
 
-Application code will be hosted in in a repository at [https://github.com/cu-ecen-5013/final-project-pshiralagi-1]
+Application code will be hosted in in a repository at (https://github.com/cu-ecen-5013/final-project-pshiralagi-1)
 
 I acquired 1 additional repository for application code.
 
