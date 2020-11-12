@@ -16,7 +16,8 @@
 | Sprint 1 |	:heavy_check_mark:	 | Pavan |	[Accelerometer Functionality Test](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/3#issue-734186004)|
 | Sprint 1 |	:heavy_check_mark:	 | Pavan |	[Accelerometer Interfacing](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/4#issue-734186753)|
 | Sprint 2 |	:heavy_check_mark:	 | Pavan |	[Replace accelerometer with PIR or switch](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/6#issue-738581434)|
-| Sprint 2 |	:x:	 | Pavan |	[Client/Server Socket Implementation](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/7#issue-738581780)|
+| Sprint 2 |	:heavy_check_mark:	 | Pavan |	[Client/Server Socket bringup](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/7#issue-738581780)|
 | Sprint 2 |	:heavy_check_mark:	 | Pavan |	[Add i2c based temp sensor, tmp 102](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/8#issue-741885634)|
 | Sprint 3 |	:x:	 | Pavan |	[Inter-process Communication]|
+| Sprint 3 |	:x:	 | Pavan |	[Code integration]|
 | Sprint 3 |	:x:	 | Pavan |	[Cleanup and Testing]|
