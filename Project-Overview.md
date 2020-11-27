@@ -2,7 +2,7 @@
 This course has presented ideas in Embedded Linux which have been reinforced by the assignments we have covered through the semester, giving us a thorough understanding of these topics. In this project my goal is to get some practical experience with some of the ideas presented in the lectures but not covered by our assignments.
 The system represented in the figure below consists of two subsystems which act as motion detection and temperature monitoring systems. Subsystem 1 acts as the data producer, it runs three separate processes, one to detect motion and activate an LED, one to read data from the temperature sensor (producer process), and the other to implement socket programming (consumer process). Data read from the temperature sensor is passed to the socket process through shared memory, a form of inter-process communication (IPC). This data is then passed to the second subsystem (consumer subsystem) via a socket which displays temperature on a monitor.
 
-![System Block Diagram](https://drive.google.com/uc?export=view&id=1t451iSRsfFw5k6qC-HqHHUiePLYsesMW)
+![System Block Diagram](https://drive.google.com/uc?export=view&id=1cubJlsXQ7H2WAN4afstS3csQOkdAuBtr)
 
 ### Target Build System
 Buildroot will be the target build system on both subsystems.
