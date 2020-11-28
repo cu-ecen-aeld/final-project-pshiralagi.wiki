@@ -20,4 +20,4 @@
 | Sprint 2 |	:heavy_check_mark:	 | Pavan |	[Add i2c based temp sensor, tmp 102](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/8#issue-741885634)|
 | Sprint 3 |	:heavy_check_mark:	 | Pavan |	[Inter-process Communication](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/9#issue-741892226)|
 | Sprint 3 |	:heavy_check_mark:	 | Pavan |	[Code integration](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/10#issue-741893926)|
-| Sprint 4 |	:x:	 | Pavan |	[Cleanup and Update](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/11#issue-741895631)|
+| Sprint 4 |	:heavy_check_mark:	 | Pavan |	[Cleanup and Update](https://github.com/cu-ecen-5013/final-project-pshiralagi/issues/11#issue-741895631)|
