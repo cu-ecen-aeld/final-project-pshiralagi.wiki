@@ -7,7 +7,6 @@ See <TODO: insert link to video>
 The video demonstrates:
 
 - Setup of subsystem 1
-. i2c based temperature sensor
 - Setup of subsystem 2
 - Connect subsystem 1 and 2 using socket programming
 - Motion detection and light control
@@ -16,11 +15,12 @@ The video demonstrates:
 ## Challenges
 My most difficult challenge when implementing this project were:
 
-- Challenge 1
-- Challenge 2
+- Understanding and implementing i2c interface to temperature sensor
+- Understanding and implementing IPC
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-- Lesson 1
-- Lesson 2
+- Working of shared memory
+- Accessing i2c based sensor
+- Serial port interaction with Buildroot
