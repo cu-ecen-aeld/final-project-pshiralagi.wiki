@@ -6,7 +6,7 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-- Setup of subsystem 1
+- Setup of subsystem 1 - GPIO, i2c temperature sensor and shared memory implementation
 - Setup of subsystem 2
 - Connect subsystem 1 and 2 using socket programming
 - Motion detection and light control
