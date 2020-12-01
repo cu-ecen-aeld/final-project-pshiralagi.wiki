@@ -34,3 +34,6 @@ I acquired 1 additional repository for application code.
 
 ### Schedule Page
 [Link to schedule page](https://github.com/cu-ecen-5013/final-project-pshiralagi/wiki/Final-Project-Assignment-Schedule-Page)
+
+### Student Video Demo
+[Link to video demo wiki page](https://github.com/cu-ecen-5013/final-project-pshiralagi/wiki/Pavan's-Final-Project-Video)
