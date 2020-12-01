@@ -22,5 +22,6 @@ My most difficult challenge when implementing this project were:
 The most important topics I learned from this project were:
 
 - Working of shared memory
+- Hardware precautions to avoid electrostatic discharge damage
 - Accessing i2c based sensor
 - Serial port interaction with Buildroot
